@@ -1,0 +1,10 @@
+.env
+.env.*
+!.env.example
+.venv/
+__pycache__/
+*.pyc
+learnmate.db
+.streamlit/secrets.toml
+.agents/
+.claude/
